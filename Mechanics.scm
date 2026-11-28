@@ -105,7 +105,7 @@ Each combatant has the same set of actions available per round: One ,(it [Action
 You can take actions in arbitrary order but each action has to be completed before you can start the next one.
 In particular this means you cannot make your attack in the middle of a move without special abilities.
 
-,(subsection : title [Combat Actions][
+,(subsection :title [Combat Actions][
   ,(index "Combat Action")
   ,(itemize (item [Attack: Strike an enemy with a weapon or cast a spell])
             (item [Charge:
@@ -125,7 +125,7 @@ In particular this means you cannot make your attack in the middle of a move wit
             (item [Take a second move action])
             (item [Administer a potion to someone else]))
 ])
-,(subsection : title [Move Actions][
+,(subsection :title [Move Actions][
   ,(index "Move")
   ,(itemize (item [Move your speed])
             (item [Shift 5: Move carefully accross the battlefield and don't trigger attacks of opportunity])
@@ -139,17 +139,17 @@ In particular this means you cannot make your attack in the middle of a move wit
   Movement through ,(bold "Difficult Terrain") requires the character to spend two feet of speed to move one foot of distance.
   This means that shifting out of combat is usually not possible in difficult terrain.
 ])
-  ,(subsection : title [Quick Actions][
+  ,(subsection :title [Quick Actions][
   ,(index "Quick Action")
   ,(itemize (item [Draw and ready a single item you have on you.]))
 ])
-,(subsection : title [Free Actions][
+,(subsection :title [Free Actions][
   You can take as many free actions as you like.
   ,(itemize (item [Speak a few words])
             (item [Drop prone])
             (item [Drop an item you hold in your hands]))
 ])
-,(subsection : title [Reactions][
+,(subsection :title [Reactions][
   ,(index "Reaction")
   ,(itemize (item [Opportunity Attack:
     If target moves out of an area within an enemies melee reach, that enemy can make a melee Attack against the target.
@@ -233,7 +233,7 @@ The different types of damage are:
   ,(index "Attributes")
   Heroes have three attributes:
   ,(itemize (item [Toughness])
-            (item [Agility])
+            (item [Dexterity])
             (item [Mind]))
 ])
 
