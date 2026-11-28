@@ -1,10 +1,8 @@
 (use-modules (skribilo package web-book2)
-             (skribilo index)
-             (skribilo table))
+             (skribilo index))
 
 (include "macros.scm")
 
-(make-index (default-index))
 (document :title [Aaargh!]
     (include "Mechanics.scm")
     (include "Aaargh.scm")

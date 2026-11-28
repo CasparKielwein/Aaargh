@@ -37,7 +37,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 ])
 
 ,(subsection :title [Sneak Attack][
-(index "Sneak Attack")
+,(index "Sneak Attack")
     Rogues specialize in dealing devastating attacks from the shadows.
 
     ,(disipline-rank 1 "Sneak Attack"

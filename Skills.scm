@@ -1,6 +1,6 @@
 (chapter :title [Skills][
 ,(index "Skill")
-,(section [
+,(section :title[Skill List][
 ,(subsection :title [Arcane (Mind)][
     ,(it [Arcane]) represents the characters knowledge of occult lore, spells, and magical beasts.
     Use it to identify strange phenomena, places, creatures, and spells.
