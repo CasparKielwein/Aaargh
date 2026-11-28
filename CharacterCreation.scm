@@ -71,7 +71,7 @@ To create your hero you have to make some choices.
 
 ,(section :title [Attributes][
    After you have chosen a path you should have a good idea which attributes your hero is going to use the most.
-   You now have to put five points into the three Attributes `Toughness`, `Dexterity`, `Mind`.
+   You now have to put five points into the three Attributes ,(bold [Toughness]), ,(bold [Dexterity]), ,(bold [Mind]).
    No Attribute can have an initial value below zero or higher than three.
 ])
 ,(section :title [Equipment][

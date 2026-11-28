@@ -21,7 +21,7 @@ Your mystical powers come from your connection to the forces of nature itself.
 
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Stealth, Nature, Heal, Perception])
-             (item [Starting Hit Points: 8 + ,(it [Tough])])  
+             (item [Starting Hit Points: 8 + ,(it [Tough])])
              (item [Hit Points per Level: 4])
              (item [Endurance: 6])
              (item [Power-Points: 3]))
@@ -137,7 +137,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
 ,(subsubsection :title [Lone Rangers][
   Lone Rangers are not a true circle, but druids which prefer to work alone.
 
-  If you start a combat encounter with no ally within 10` you gain a Power-Point.
+  If you start a combat encounter with no ally within 10' you gain a Power-Point.
 ])
 ,(subsubsection :title [Circle of Natures Communion][
   If you start a combat encounter adjacent to two or more allies, you gain a Power-Point

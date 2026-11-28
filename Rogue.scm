@@ -5,7 +5,7 @@ You are a rogue, trickster, schemmer, scroundel.
 
 Rogues specialize on exploiting every weakness they find in their enemies.
 On face value, they don't appear very threatening, having a low number of hit points and wielding small weapons.
-But once a rogue inevitably finds a weakness in their target, they show their true power using their *sneak attacks* for devastating effect.
+But once a rogue inevitably finds a weakness in their target, they show their true power using their ,(it [sneak attacks]) for devastating effect.
 
 ,(comment [
     The play-style of the rogue is focuses on exploiting opportunities.
@@ -23,7 +23,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Stealth, Streetwise, Athletics, Charm])
-             (item [Starting Hit Points: 6 + ,(it [Tough])])  
+             (item [Starting Hit Points: 6 + ,(it [Tough])])
              (item [Hit Points per Levefl: 3])
              (item [Endurance: 6])
              (item [Power-Points: 3]))
@@ -42,11 +42,11 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 
     ,(disipline-rank 1 "Sneak Attack"
         "0 PP" "Free Action" "one enemy" 
-        "Once per round, when you hit a target with advantage you can chose do a `Sneak Attack`. If you do so, the attack deals an additional `2d6` damage.")
+        [Once per round, when you hit a target with advantage you can chose do a ,(bold [Sneak Attack]). If you do so, the attack deals an additional ,(bold [2d6]) damage.])
         
         ,(disipline-rank 2 "Assassin"
         "-" "-" "-" 
-        "Your Sneak Attack deals `d8` instead of `d6` damage.")
+        [Your Sneak Attack deals ,(bold [d8]) instead of ,(bold [d6]) damage.])
         
         ,(disipline-rank 2 "Thief"
         "-" "-" "-" 

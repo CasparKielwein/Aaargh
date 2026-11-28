@@ -27,7 +27,7 @@ You can carry five small items in pouches where you can quickly reach them.
               (item [Devastating: Critical hits with this weapon deal extra damage. A critical hit deals an extra 1W damage at levels 1-10, 2W at levels 11-20 and 3W at levels 21 to 25.])
               (item [Sharp(x): When rolling the weapon’s damage results in a roll lower than the sharp value of the weapon for any die, the damage of that roll is considered the sharp value of the weapon instead.])
               (item [Load: After making an attack with the weapon, the user needs to spend an action to reload the weapon, before they can attack with it again.])
-              (item [Light: Melee Attacks with this Weapon can be made with *Dexterity* or *Toughness*.])
+              (item [Light: Melee Attacks with this Weapon can be made with ,(it [Dexterity]) or ,(it [Toughness]).])
               (item [Large: You can carry two large itmes without being encumbered])
     )
 ])
@@ -99,9 +99,9 @@ You can carry five small items in pouches where you can quickly reach them.
 ,(comment[
     Blade Weapons have the greatest utility but generally do one die type less damage than Axes.
     Talents and Maneuvers targeting blade Weapons are better than those for Axes and Hammers.
-    Axes have the highest potential for damage having the *devastating* attribute and talents supporting conditionally damage boni.
+    Axes have the highest potential for damage having the ,(it [devastating]) attribute and talents supporting conditionally damage boni.
     Hammers are have the highest average damage. Talents supporting hammers add debuffs that are useful for low damage builds.
-    Crossbows do more damage than bows, but the `Load` Attribute limits them to one attack per round.
+    Crossbows do more damage than bows, but the ,(bold [Load]) Attribute limits them to one attack per round.
     Thrown Weapons do even less damage but provide versatility by being one-handed and also usable as melee weapons.
    ,(linebreak)
     Everyone can wear every armor, there are no restriction for class or attribute values.
@@ -162,7 +162,7 @@ You can carry five small items in pouches where you can quickly reach them.
         Will +1, Ref +1, Fort +1
     ])
     ,(subsubsection :title [Weapon of Light][
-        Any Weapon  
+        Any Weapon
         Speak a command word and the weapon sheds light like a torch.
     ])
     ,(subsubsection :title [Silvered Weapon][
@@ -226,12 +226,12 @@ You can carry five small items in pouches where you can quickly reach them.
         When cause damage with a weapon attack or a spell, you gain one temporary hit point per enemy you damage.
     ])
     ,(subsubsection :title [Songblade][
-        Any blade weapon  
+        Any blade weapon
         The songblade emits unnatural sounds and music when you fight with it.
         It counts as a muiscal instrument and you are automatically proficient with it.
     ])
     ,(subsubsection :title [Spellslingers Wand][
-        A well balanced Magic Wand  
+        A well balanced Magic Wand
         You can cast spells which manifest as ranged attacks against a single target as a Quick action instead of a full action.
     ])
     ,(subsubsection :title [Berserker Armor][

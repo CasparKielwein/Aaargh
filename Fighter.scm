@@ -24,7 +24,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
 
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Athletics, Intimidate, Streetwise])
-             (item [Starting Hit Points: 10 + ,(it [Tough])])  
+             (item [Starting Hit Points: 10 + ,(it [Tough])])
              (item [Hit Points per Level: 5])
              (item [Endurance: 6])
              (item [Power-Points: 3]))
@@ -47,7 +47,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
       When you move 10' as part of your attack action you deal an additional 1d6 damage.
    ])
    ,(subsubsection :title [Armored Fighter][
-      When you wear heavy armor you gain a +2 Bonus to the secondary defenses `Fortitude`, `Reflex`, and `Will`.
+      When you wear heavy armor you gain a +2 Bonus to the secondary defenses ,(bold [Fortitude]), ,(bold [Reflex]), and ,(bold [Will]).
    ])
 ])
 
@@ -91,14 +91,14 @@ You are a Fighter! You best foes with physical might and superior martial prowes
    (item [Combat Challenge
       You are a defender of the weak, forcing enemies to face you in battle instead of your allies.
       Choose Combat Challenge if you want to be a protector and guardian.])
-   (item [Brash Strike  
+   (item [Brash Strike
       Crush your enemies with a mighty blow
       Choose Brash Strike if you want to overwhelm your foes with pure force])
-   (item [Reaping Strike  
+   (item [Reaping Strike
       Attack foes around you reaping a bloody harvest.])
-   (item [Lead the Fight  
+   (item [Lead the Fight
       Break into the enemy lines and lead the way for your allies])
-   (item [Sure Strike  
+   (item [Sure Strike
       A precise attack displaying your superior fighting skills.]))
 
    ,(subsubsection :title [Combat Challenge][
@@ -159,11 +159,11 @@ You are a Fighter! You best foes with physical might and superior martial prowes
 
       ,(disipline-rank 2 "Lead the charge"
          "+1 PP" "-" "-" 
-         "After your attack one ally within your `Mind` * 5' state can make a charge attack.")
+         [After your attack one ally within your ,(bold [Mind]) * 5' state can make a charge attack.])
                   
       ,(disipline-rank 2 "Knock Back"
          "+1 PP" "" "" 
-         "On hit you knock the target back 5 time your `Tough` feet.")
+         [On hit you knock the target back 5 time your ,(bold [Tough]) feet.])
 
       ,(todo "Lead the Fight" "Add rank 3 and higher")
    ])

@@ -22,7 +22,7 @@ Four powers are fueled by your face and unbreakable conviction.
 
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Religion, Athletics, Charm, Proficiency with Healers Kit.])
-             (item [Starting Hit Points: 8 + ,(it [Tough])])  
+             (item [Starting Hit Points: 8 + ,(it [Tough])])
              (item [Hit Points per Level: 4])
              (item [Endurance: 6])
              (item [Power-Points: 3]))

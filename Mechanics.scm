@@ -16,7 +16,7 @@ Typically you will add the following boni to the die:
 ,(subsection :title [Advantage and Disadvantage][
   ,(index "Advantage")
   ,(index "Disadvantage")
-  If you have an ,(bold "Advantage") you roll one more die and choose the higher roll.  
+  If you have an ,(bold "Advantage") you roll one more die and choose the higher roll.
   If you have a ,(bold "Disdvantage") you roll one more die and choose the lower result.
 
   Advantage and Disadvantage don't stack, but cancel out each other.
@@ -66,7 +66,7 @@ To save against a condition, roll a single d20. on a Roll of 11 or higher, you p
 
 ,(section :title [Hitpoints and Healing][
 ,(index "Hitpoint")
-Hitpoints at level 1 are determined by your class and the ,(bold [Toughness]) attribute.  
+Hitpoints at level 1 are determined by your class and the ,(bold [Toughness]) attribute.
 Each Level your hero gains they receive additional hitpoints. 
 The number of hitpoints gained it determined by the class you choose for your hero.
 
@@ -100,7 +100,7 @@ Players can also roll knowledge checks to see if their heroes have additional kn
 
 A combat encounter is separated into rounds. Each round is again split into turns, with one turn per combatant.
 
-Each combatant has the same set of actions available per round: One *Action*, one *Move*, and one *Quick*.
+Each combatant has the same set of actions available per round: One ,(it [Action]), one ,(it [Move]), and one ,(it [Quick]).
 
 You can take actions in arbitrary order but each action has to be completed before you can start the next one.
 In particular this means you cannot make your attack in the middle of a move without special abilities.
@@ -121,7 +121,7 @@ In particular this means you cannot make your attack in the middle of a move wit
               ])
             (item [Use an Item])
             (item [Assist: An adjacent ally gains advantage on one roll until the start of your next turn.])
-            (item [Attempt to `stabilize` a dying creature. Roll Heal against 10.])
+            (item [Attempt to ,(bold [stabilize]) a dying creature. Roll Heal against 10.])
             (item [Take a second move action])
             (item [Administer a potion to someone else]))
 ])
@@ -174,7 +174,7 @@ While Grappling:
 
 If you are being grappled:
 ,(itemize (item [All attacks you make are rolled with disadvantage except grappling actions.])
-          (item [You can try to break the grapple by rolling an unarmed attack against the opponents *Fortitude*. This can be done as a *Move Action*.])
+          (item [You can try to break the grapple by rolling an unarmed attack against the opponents ,(it [Fortitude]). This can be done as a ,(it [Move Action]).])
           (item [You can try to control the grapple by making an unarmed Attack against Reflex of the opponent. If you succeed you control the grapple.])
           (item [You cannot move or stand up from being prone. You can still teleport if you have the ability.]))
 
@@ -188,7 +188,7 @@ If you control the grapple:
 ,(section :title [Damage and Damage types][
 ,(index "Damage Types")
 The different types of damage are:
-,(itemize (item [Physical Damage is the most common type of damage caused by most weapons and several spells. When an effect does not specify its damage type, it is assumed that it causes *physical damage*.])
+,(itemize (item [Physical Damage is the most common type of damage caused by most weapons and several spells. When an effect does not specify its damage type, it is assumed that it causes ,(it [physical damage]).])
           (item [Fire])
           (item [Cold])
           (item [Lightning])

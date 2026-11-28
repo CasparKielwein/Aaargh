@@ -59,7 +59,7 @@ Aaargh is a working title, it might or might not get a serious name later.
 
 ,(section :title [Comment Blocks][
 ,(comment [
-Scattered throughout the documents are blocks marked with *Comment*.
+Scattered throughout the documents are blocks marked with ,(it [Comment]).
 These contain commentary and thoughts of the developers behind design decisions etc.
 They are not meant to be contained within compiled books etc.
 These thoughts might be somewhat unfiltered are not necessarily agreed upon by all writers.

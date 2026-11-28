@@ -22,10 +22,10 @@ Stout and stubborn, Warriors and Craftsmen, Kings and Queens of the Mountain Hal
 ,(subsection :title [Discipline: Dwarven Resilience][
     ,(disipline-rank 1 "Dwarven Resilience"
         "1 PP" "Quick Action" "Self" 
-        "On your turn: As a `Quick Action` you can choose to spend one point of *Endurance* to regain hit points.")
+        [On your turn: As a ,(bold [Quick Action]) you can choose to spend one point of ,(it [Endurance]) to regain hit points.])
     ,(disipline-rank 2 "Dwarven Resistance"
             "-" "-" "-" 
-            "When you use your Dwarven Resilience, you gain *Damage Resistance* until the end of your next turn.")
+            [When you use your Dwarven Resilience, you gain ,(it [Damage Resistance]) until the end of your next turn.])
     ,(disipline-rank 2 "Recover"
             "-" "-" "-" 
             "When you use your Dwarven Resilience, you can save against all conditions you currently suffer.")
@@ -148,7 +148,7 @@ Horned and Dangerous, Large and in Charge
         
     ,(disipline-rank 1 "Ambition"
         "1 PP" "Free Action" "Self" 
-        "You may spend a *Power-Point* on your turn to gain an additional Combat Action. This ability may only be used once per turn.")
+        [You may spend a ,(it [Power-Point]) on your turn to gain an additional Combat Action. This ability may only be used once per turn.])
 
     ,(disipline-rank 2 "Sidestep"
         "-" "-" "-"

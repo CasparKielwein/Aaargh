@@ -20,7 +20,7 @@ fanmail can then be used for (temporary) advantages during play; once it has bee
 
 Generally speaking, you may not gain stuff you already have from the normal rules; so for example if you attack with advantage, you can't reroll that attack - you already rolled 2 dice and picked the better one
 
-There is also *some* player empowerment:
+There is also ,(it [some]) player empowerment:
 
 ,(itemize (item [for 3 points you can introduce a minor fact or friendly NPC])
         (item [for 6 points you can introduce a major fact or powerful/ very useful friendly NPC])

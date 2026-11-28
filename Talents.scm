@@ -2,7 +2,7 @@
 ,(index "Talents")
 
 ,(section :title [Ride the Lightning][
-After you hit a target with a lightning power like *Lightning Bolt*, you can immediately teleport adjacent to the target as a free action.
+After you hit a target with a lightning power like ,(it [Lightning Bolt]), you can immediately teleport adjacent to the target as a free action.
 ])
 ,(section :title [Elemental Adaption][
 You have achieved mastery of an element.
@@ -21,8 +21,8 @@ All damage caused by spells of this discipline is now of the chosen damage type.
 ,(todo "Talent Forced Movement" "Add a talent supporting forced movement of foes")
 
 ,(section :title [Headman's Chop][
-When you hit a prone enemy with a *Blade* Weapon, you deal Dex extra Damage.
-When you it a prone enemy with an *Axe*, you deal Tough extra Damage.
+When you hit a prone enemy with a ,(it [Blade]) Weapon, you deal Dex extra Damage.
+When you it a prone enemy with an ,(it [Axe]), you deal Tough extra Damage.
 ])
 ,(section :title [Hammer Blow][
 When using a hammer to Knock an enemy prone or stun an enemy, you gain advantage, when rolling to check if the enemy is affected.
@@ -46,10 +46,10 @@ After making an attack with one weapon you can use your Quick Action to make ano
 When you are the target of a melee attack and the attack misses you can make an attack against the enemy which missed you as a reaction.
 ])
 ,(section :title [The Sentinel][
-Attacks of Opportunity are free actions instead of `reactions`.
+Attacks of Opportunity are free actions instead of ,(bold [reactions]).
 ])
 ,(section :title [Brace Polearm][
-You must wield a polearm with the `reach` property to benefit from this talent.
+You must wield a polearm with the ,(bold [reach]) property to benefit from this talent.
 Enemies within 10' trigger attacks of opportunity instead of only adjacent enemies.
 ])
 ,(section :title [Armed Wrestling][
@@ -75,23 +75,23 @@ When you take a multi-class talent, you are considered to be a member of the ass
 ])
 
 ,(section :title [Furymancer][
-Multiclass Sorcerer  
-Requirements: *Rage* Discipline  
+Multiclass Sorcerer
+Requirements: ,(it [Rage]) Discipline
 You gain access to sorcerer spell disciplines.
 You gain a single rank in one sorcerer discipline.
 You can cast spells of sorcerer disciplines only while you are under the effect of your rage.
 ])
 ,(section :title [Virtuoso][
-Multiclass Sorcerer  
-Requirements: Proficiency in a musical instrument  
+Multiclass Sorcerer
+Requirements: Proficiency in a musical instrument
 You gain access to sorcerer spell disciplines.
 You gain a single rank in one sorcerer discipline.
 You can cast spells of sorcerer disciplines only while you are using a musical instrument.
 The songs you play serve as the core component of all your spells.
 ])
 ,(section :title [Templar][
-Multiclass Godsworn  
-Requirements: Religion Skill  
-You gain access to the *Divine Challenge* discipline of the Godsworn class and a single rank in that discipline.
+Multiclass Godsworn
+Requirements: Religion Skill
+You gain access to the ,(it [Divine Challenge]) discipline of the Godsworn class and a single rank in that discipline.
 ])
 ])

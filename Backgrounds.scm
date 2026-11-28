@@ -37,14 +37,14 @@ Your character lived a simple life among the countless farmers that populate rur
     ,(enumerate
         (item [Hero of the Rebellion:
             Your people rose up against unjust rule, and you became their unlikely leader.
-            You are now a hero to the oppressed and an enemy of the powers that were.  
+            You are now a hero to the oppressed and an enemy of the powers that were.
             Enemy: You freed the people from a tyrant, but he still holds a grudge. A powerful and cruel man wants to see you suffer.])
         (item [Last Survivor:
             A terrible catastrophe, war, disease, or natural disaster claimed every life in your community but yours.])
         (item [Child of another world:
             You where born under very auspicies circumstances or one of your parents might not actually be a mortal being.])
         (item [Friends in High Places:
-            Ally: Either your mentor is still alive or their principal friends have become yours.  
+            Ally: Either your mentor is still alive or their principal friends have become yours.
             Enemy: Powerful people have powerful enemies. An enemy of your mentor has turned her ire towards you.])
         (item [Pulled into the War:
             A lord recruited you into his army. You rose through the ranks and were recommended for your unexpected heroism.])

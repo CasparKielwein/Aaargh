@@ -2,37 +2,37 @@
 ,(index "Skill")
 ,(section [
 ,(subsection :title [Arcane (Mind)][
-    *Arcane* represents the characters knowledge of occult lore, spells, and magical beasts.
+    ,(it [Arcane]) represents the characters knowledge of occult lore, spells, and magical beasts.
     Use it to identify strange phenomenons, places, creatures, and spells.
-    The *Arcane* skill is used to perform many rituals.
+    The ,(it [Arcane]) skill is used to perform many rituals.
 ])
 ,(subsection :title [Religion (Mind)][
     In a world of gods and demons, knowledge of these beings and their realms is of particular importance.
-    *Religion* is useful to identify beings of the spiritual realms as well as mortal cults and religions.
-    Characters can use *Religion* to perform prayers and rituals.
+    ,(it [Religion]) is useful to identify beings of the spiritual realms as well as mortal cults and religions.
+    Characters can use ,(it [Religion]) to perform prayers and rituals.
 ])
 ,(subsection :title [Nature (Mind)][
-    Heroes use the *Nature* skill to identify plants and beasts as well as navigate through and survive the wilderness.
+    Heroes use the ,(it [Nature]) skill to identify plants and beasts as well as navigate through and survive the wilderness.
 ])
 ,(subsection :title [Athletics (Tough)][
     Jump, swim, climb, run long distances, etc.
 ])
 ,(subsection :title [Perception (Mind)][
-    Roll *Perception* to find hidden threats, traps, and detect ambushes.
+    Roll ,(it [Perception]) to find hidden threats, traps, and detect ambushes.
 ])
 ,(subsection :title [Streetwise (Mind)][
-    The *Streetwise* skill represents the characters ability to identify potential allies and threats in an urban environment.
-    In particular roll *Streetwise* when you want to find out if someone is deceiving you.
+    The ,(it [Streetwise]) skill represents the characters ability to identify potential allies and threats in an urban environment.
+    In particular roll ,(it [Streetwise]) when you want to find out if someone is deceiving you.
 ])
 ,(subsection :title [Stealth (Dex)][
     After you finish movement in a position where you are concealed, you can make a strealth check to become hidden from your enemies.
 ])
 ,(subsection :title [Charm (Mind)][
-    Use the *charm* skill to persuade people of your point of view.
+    Use the ,(it [charm]) skill to persuade people of your point of view.
 ])
 ,(subsection :title [Intimidate (Mind)][
-    Use *Intimidate* to make people do what you want them to against their will.
-    If you use *Intimidate* against someone, they will usually hold a grudge and work against you in the future.
+    Use ,(it [Intimidate]) to make people do what you want them to against their will.
+    If you use ,(it [Intimidate]) against someone, they will usually hold a grudge and work against you in the future.
 ])
 ,(comment[
     Nine Skills seems like a manageable number, which still covers the typical situations of a dungeon crawler.
@@ -59,12 +59,12 @@ They allow you to develop a character in a direction not dictated by the choice 
     ,(todo "Talent Skill: Nature" "Herbalist")
 ])
 ,(comment[
-    The herbalist discipline allows characters who are not spellcasters and do not necessarily have a high *mind* stat to heal and buff their allies.
+    The herbalist discipline allows characters who are not spellcasters and do not necessarily have a high ,(it [mind]) stat to heal and buff their allies.
     This way one can build a forest ranger type character who supports their allies without resorting to magic.
 ])
 
 ,(subsection :title ["Preternatural Speed" (Athletics)][
-    While heroes with a high bonus in *Athletics* can already jump considerable distances and heights this discipline takes them to a superhuman level.
+    While heroes with a high bonus in ,(it [Athletics]) can already jump considerable distances and heights this discipline takes them to a superhuman level.
     
     ,(disipline-rank 1 "Leap"
         "1 PP" "Free Action" "Self" 
@@ -87,7 +87,7 @@ They allow you to develop a character in a direction not dictated by the choice 
 ,(subsection :title [Find Weakness (Streetwise)][
     ,(disipline-rank 1 "Find Weakness"
         "1 PP" "Quick ACtion" "Target you can observe" 
-        "Roll an *Streetwise* check against the targets will defence. If you succeed, the target has vulnerability against damage from your next attack against it.")
+        [Roll an ,(it [Streetwise]) check against the targets will defence. If you succeed, the target has vulnerability against damage from your next attack against it.])
 ])
 ,(subsection :title [Stealth][
 
@@ -103,11 +103,11 @@ They allow you to develop a character in a direction not dictated by the choice 
 ,(subsection :title [Disarming Presence (Charm)][
     ,(disipline-rank 1 "Disarming Presence"
         "0 PP" "Quick Action" "Creature you can see and who can see you" 
-        "Roll a *Charm* check against will defense of target.
+        [Roll a ,(it [Charm]) check against will defense of target.
         If you succeed te target has disadvantage on all attacks against you until the end of your next turn.
-        If you have marked the target, the mark is removed. If you mark a target effected by *Disarming Presence*, the disarming presence is lost immediately.
+        If you have marked the target, the mark is removed. If you mark a target effected by ,(it [Disarming Presence]), the disarming presence is lost immediately.
         On your turn you can spend your Quick Action to extend the duration of the effect until the end of the next turn.
-        You do not need to roll again.")
+        You do not need to roll again.])
 
 ,(disipline-rank 2 "Overwhelming Presence"
         "+1 PP" "-" "-" 
@@ -144,9 +144,9 @@ They allow you to develop a character in a direction not dictated by the choice 
 
     ,(disipline-rank 3 "Explosive Alchemy"
         "0 PP" "30 minutes" "-" 
-        "You have learned to put offensive area of effect spells into your elixiers.
-        When the bottle is opened or broken, roll Alchemy tests with `Mind` as attack rolls.
-        You are considered to be under no tempory effects which would influence the attack, damage rolls or attack effects.")
+        [You have learned to put offensive area of effect spells into your elixiers.
+        When the bottle is opened or broken, roll Alchemy tests with ,(bold [Mind]) as attack rolls.
+        You are considered to be under no tempory effects which would influence the attack, damage rolls or attack effects.])
 
 ])
 ,(subsection :title [Treat Wounds (Healers Kit)][

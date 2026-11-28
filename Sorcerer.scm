@@ -17,7 +17,7 @@ You are a Sorcerer, as master of the arcane forces!
 
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Arcane, History, Heal, Streetwise])
-             (item [Starting Hit Points: 6 + ,(it [Tough])])  
+             (item [Starting Hit Points: 6 + ,(it [Tough])])
              (item [Hit Points per Level: 3])
              (item [Endurance: 6])
              (item [Power-Points: 3]))
@@ -89,17 +89,17 @@ Every Sorcerer obtained their magical powers through a different source, from an
 
     ,(disipline-rank 1 "Cloud Mind"
         "0" "Full Action" "Magic Ranged attack 60'"
-        "Attack + Mind against target `Will`
+        [Attack + Mind against target ,(bold [Will])
         On hit the target rolls with disadvantage on all actions and can't use reactions.
-        A successful save at the end of the targets turn ends the effect.")
+        A successful save at the end of the targets turn ends the effect.])
 
     ,(disipline-rank 3 "Command"
         "1" "Full Action" "Single creature within 60' who can hear you"
-        "Attack + Mind against target `Will`
+        [Attack + Mind against target ,(bold [Will])
         On hit you can give the target a simple command which it will immediately execute for a single action.
         Examples for commands are: attack an ally, drop a weapon, run away etc.
         This command can cause the target to trigger attacks of opportunity.
-        If the command can not be executed within a single combat action, the target will spend one combat action following it and then stop.")
+        If the command can not be executed within a single combat action, the target will spend one combat action following it and then stop.])
 
     ,(disipline-rank 5 "Master of Puppets"
             "X" "Full Action" "-" 
@@ -133,10 +133,10 @@ Every Sorcerer obtained their magical powers through a different source, from an
 
     ,(disipline-rank 2 "Duplicate"
             "+1 PP" "-" "Self" 
-            "When you cast any spell which affects a single target.
-            Cost increases by 1 Power-Point.  
+            [When you cast any spell which affects a single target.
+            Cost increases by 1 Power-Point.
             The spell affects a second target within the original range of the spell.
-            Roll to hit separately for each target.")
+            Roll to hit separately for each target.])
         
     ,(disipline-rank 3 "Quick Counter"
             "+1 PP" "-" "-" 
@@ -148,16 +148,16 @@ Every Sorcerer obtained their magical powers through a different source, from an
 
     ,(disipline-rank 1 "Apparation"
             "1 PP" "Quick Action" "25'" 
-            "You conjure the gostly apparation of a mighty warrior in a free position within range.
+            [You conjure the gostly apparation of a mighty warrior in a free position within range.
             The apparation disappears at the end of your next turn.
-            You `mark` every enemy within 25' of the apparation.
-            While maked, each time an enemy makes an atack which does not incude the apparation they roll with disadvantage.")
+            You ,(bold [mark]) every enemy within 25' of the apparation.
+            While maked, each time an enemy makes an atack which does not incude the apparation they roll with disadvantage.])
         
     ,(disipline-rank 2 "Fake Wall"
             "2 PP" "Quick Action" "50'" 
-            "Create an illusionary wall of length 25' within range.
-            Make a `+Mind` attack against `Will` of every enemy within 50' who can see the wall.
-            On Hit that enemy cannot willingly enter or cross the area of the wall (save ends).")
+            [Create an illusionary wall of length 25' within range.
+            Make a ,(bold [+Mind]) attack against ,(bold [Will]) of every enemy within 50' who can see the wall.
+            On Hit that enemy cannot willingly enter or cross the area of the wall (save ends).])
 
     ,(todo "Illusion" "Add ranks 3 for discipline")
     ])
