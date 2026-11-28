@@ -69,7 +69,8 @@ Dragonborn, Half-Dragons, The ancient rulers of the skies.
         "Dragonbreath becomes ranged 10. Damage becomes d10")
     ,(disipline-rank 3 "Healing Breath"
         "1 PP" "Quick Action" "Self" 
-        "Allies in blast heal (how much?)")
+        "Allies in blast heal.")
+    ,(todo "Healing Breath" "Define how many hit points allies heal")
     ,(disipline-rank 3 "Explosive Breath"
         "+1 PP" "-" "-"
         "Dragonbreath becomes range burst 1. Requires focused breath")
@@ -90,9 +91,7 @@ Horned and Dangerous, Large and in Charge
     [A prominent nose ring or other facial jewelry]
     [Unusually large horns that curve in a distinctive pattern]
     [Black-striped fur]
-    [Horn adornments - Your horns are covered in intricate carvings]
-    [TODO]
-    [TODO])
+    [Horn adornments - Your horns are covered in intricate carvings])
 
 ,(todo "Minotauer" "Add two quirks")
 

@@ -146,7 +146,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
   Druids of the healing cove focus on the healing aspect of nature and life itself.
   Their meetings are usually peaceful and serene affairs.
 
-  TODO: Power Source, some interaction with HP
+  ,(todo "Healing Cove" "Add Power Source, some interaction with HP")
 ])
 ])
 
@@ -178,13 +178,16 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
         "Each ally in the target regains 1d6 +Mind Hit points.")
     ,(disipline-rank 2 "Burning Winds of Summer"
         "-" "-" "-" 
-        "TODO")
+        "")
+    ,(todo "Burning Winds of Summer" "Add rules")
     ,(disipline-rank 3 "Raging Storms of Fall"
         "-" "-" "-" 
-        "TODO")
+        "")
+    ,(todo "Raging Storms of Fall" "Add rules")
     ,(disipline-rank 3 "Freezing Winds of Winter"
         "-" "-" "-" 
-        "TODO")
+        "")
+    ,(todo "Freezing Winds of Winter" "Add rules")
     ,(disipline-rank 4 "Expand"
         "+1 PP" "-" "-"
         "You can choose to spend an additional Power-Point when casting a Wind Spell and increase the radius by 5'")

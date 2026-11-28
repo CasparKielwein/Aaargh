@@ -70,9 +70,9 @@ Every Sorcerer obtained their magical powers through a different source, from an
 
     ,(disipline-rank 3 "Fire Bolt"
         "-" "-" "-" 
-        "TODO modifies Bolt")
+        "")
 
-    ,(todo "Fire Bolt" "Add rules")
+    ,(todo "Fire Bolt" "Add rules, modifies Bolt")
 
     ,(disipline-rank 4 "Fire Ball"
         "2 PP" "Full Action" "Circle with diameter of 10' wthin 50'"

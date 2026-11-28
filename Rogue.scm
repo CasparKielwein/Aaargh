@@ -50,7 +50,8 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
         
         ,(disipline-rank 2 "Thief"
         "-" "-" "-" 
-        "TODO: Ideas: Swap dice of sneak attack damage for effects. Knock enemy prone, Stun enemy, slow enemy")
+        "")
+        ,(todo "Thief" "Ideas: Swap dice of sneak attack damage for effects. Knock enemy prone, Stun enemy, slow enemy")
         
         ,(disipline-rank 3 "Devastating Hit"
         "-" "-" "-" 

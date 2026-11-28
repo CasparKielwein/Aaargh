@@ -114,7 +114,8 @@ Four powers are fueled by your face and unbreakable conviction.
         "The effect lasts for 30 minutes. Touch a weapon, All attacks with that weapon deal an addtional 1d6 damage.")
         ,(disipline-rank 2 "Annoint Armor"
             "1 PP" "Quick Action" "Touch" 
-            "TODO buff a suit of armor for a full fight")
+            "")
+        ,(todo "Annoint Armor" "Buff a suit of armor for a full fight")
         ,(todo "Annoint" "Add ranks 2 and 3 for disciplie")
     ])
     ,(subsubsection :title [Beacon of Hope][
