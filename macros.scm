@@ -8,6 +8,19 @@
             (tr (td :colspan 3 [,(roman description)])))
 )
 
+; Create a talent in table format, the talent is added to the index.
+; Usage: (talent "Name" [text]) or (talent "Name" [text] :requires [requirements])
+; Without :requires the requirements row is omitted.
+; Note: in Skribilo files Guile keywords are written :key, not #:key.
+(define* (talent name text :key (requires #f))
+   (apply table :border 1 :width 50.
+            (filter identity
+               (list (tr :bg "#cfe2f3" (th [,(index name),(bold name)]))
+                     (and requires
+                          (tr (td [,(it [Requirements:]) ,(roman requires)])))
+                     (tr (td [,(roman text)])))))
+)
+
 (define (comment text)
     (paragraph (color :bg [#ead8d2] text))
 )
