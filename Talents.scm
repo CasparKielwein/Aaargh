@@ -4,10 +4,10 @@
 ,(section :title [Ride the Lightning][
 After you hit a target with a lightning power like ,(it [Lightning Bolt]), you can immediately teleport adjacent to the target as a free action.
 ])
-,(section :title [Elemental Adaption][
+,(section :title [Elemental Adaptation][
 You have achieved mastery of an element.
-Chose one type of elemental damage.
-Chose a discipline you have access to.
+Choose one type of elemental damage.
+Choose a discipline you have access to.
 You gain one rank in this discipline.
 All damage caused by spells of this discipline is now of the chosen damage type.
 ])
@@ -20,9 +20,9 @@ All damage caused by spells of this discipline is now of the chosen damage type.
 ,(todo "Talent Supporter" "Add a talent supporting buffs to allies")
 ,(todo "Talent Forced Movement" "Add a talent supporting forced movement of foes")
 
-,(section :title [Headman's Chop][
+,(section :title [Headsman's Chop][
 When you hit a prone enemy with a ,(it [Blade]) Weapon, you deal Dex extra Damage.
-When you it a prone enemy with an ,(it [Axe]), you deal Tough extra Damage.
+When you hit a prone enemy with an ,(it [Axe]), you deal Tough extra Damage.
 ])
 ,(section :title [Hammer Blow][
 When using a hammer to Knock an enemy prone or stun an enemy, you gain advantage, when rolling to check if the enemy is affected.
@@ -54,7 +54,7 @@ Enemies within 10' trigger attacks of opportunity instead of only adjacent enemi
 ])
 ,(section :title [Armed Wrestling][
 You have trained in the art of armed and armored wrestling.
-You can initiate and control a grapple even why using both hands to hold weapons.
+You can initiate and control a grapple even while using both hands to hold weapons.
 You can still grab only one target at a time.
 ])
 ,(section :title [Spell Conduit Robes][
@@ -63,9 +63,9 @@ While wearing robes, your spells do an extra 1d6 damage
 ,(section :title [Striker Type Leathers][
 While wearing medium or heavy armor made from metal, you can ready yourself for impact with a quick action and gain 3 temp HP, allowing you to last longer in battle])
 
-,(section :title [Bulwark Style Srmor][
+,(section :title [Bulwark Style Armor][
 You have trained in the art of armed and armored wrestling.
-You can initiate and control a grapple even why using both hands to hold weapons.
+You can initiate and control a grapple even while using both hands to hold weapons.
 You can still grab only one target at a time.
 ])
 

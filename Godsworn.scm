@@ -3,7 +3,7 @@
 
 As a Godsworn you have bound your service to a higher cause or a God from the spiritual realm.
 
-Four powers are fueled by your face and unbreakable conviction.
+Your powers are fueled by your faith and unbreakable conviction.
 
 ,(comment[
     Godsworn are basically Clerics, Paladins and Dnd 4e Avengers rolled together.
@@ -29,15 +29,15 @@ Four powers are fueled by your face and unbreakable conviction.
 ])
 
 ,(subsection :title [Equipment][
-,(itemize (item [Two weapons or a weapon and a shields of your choice.])
-          (item [A suite of armor])
+,(itemize (item [Two weapons or a weapon and a shield of your choice.])
+          (item [A suit of armor])
           (item [A holy symbol of your religion])
           )
 ])
 
 ,(subsection :title [Domain][
     ,(subsubsection :title [Luck][
-        Every time you coll a natural 20, you gain a Power-Point
+        Every time you roll a natural 20, you gain a Power-Point
     ])
     ,(subsubsection :title [Nature][
         You gain access to one druid discipline of your choice.
@@ -59,7 +59,7 @@ Four powers are fueled by your face and unbreakable conviction.
 ,(subsection :title [Sacred Oath][
     ,(subsubsection :title [Oath of the Protector][
         You gain additional two Hit Points per level.
-        You gain additional four levels of Endurance.
+        You gain four additional points of Endurance.
     ])
     ,(subsubsection :title [Oath of the Avenger][
         When you hit a target marked by you with an attack, the attack deals an extra 1d6 damage.
@@ -86,7 +86,7 @@ Four powers are fueled by your face and unbreakable conviction.
                 "The target spends a point of Endurance and regains HP accordingly.")
     ,(disipline-rank 2 "Cure"
                 "1 PP" "Quick Action" "Yourself or one Ally within 25'"
-                "The target immmediately saves against all adverse conditions")
+                "The target immediately saves against all adverse conditions")
     ,(disipline-rank 3 "Healing Font"
                 "2 PP" "Quick Action" "All Allies within 25'"
                 "The target can spend a point of Endurance and regains HP accordingly.")
@@ -97,32 +97,32 @@ Four powers are fueled by your face and unbreakable conviction.
             "The target has advantage on a Roll of their choice until the end of your next turn.")
         ,(disipline-rank 2 "Protective Prayer"
             "1 PP" "Quick Action" "Allies within 25'" 
-            "Chose a secondary defense, all attacks against that defense are rolled with disadvantage until the end of your next turn")
-        ,(todo "Bless" "Add ranks 3 for disciplie")
+            "Choose a secondary defense, all attacks against that defense are rolled with disadvantage until the end of your next turn")
+        ,(todo "Bless" "Add ranks 3 for discipline")
     ])
     ,(subsubsection :title [Divine Challenge][
         You challenge a foe to face you or suffer holy wrath.
         
         ,(disipline-rank 1 "Divine Challenge"
             "0 PP" "Quick Action" "Range 50'" 
-            "You mark the target until the end of your next turn. If the target makes an attack which does not include, it takes damage equal to your Mind + 3.")
-        ,(todo "Divine Challange" "Add ranks 2 and 3 for disciplie")
+            "You mark the target until the end of your next turn. If the target makes an attack which does not include you, it takes damage equal to your Mind + 3.")
+        ,(todo "Divine Challenge" "Add ranks 2 and 3 for discipline")
     ])
-    ,(subsubsection :title [Annoint][
-        ,(disipline-rank 1 "Annoint Weapon"
+    ,(subsubsection :title [Anoint][
+        ,(disipline-rank 1 "Anoint Weapon"
             "2 PP" "Quick Action" "Touch" 
-        "The effect lasts for 30 minutes. Touch a weapon, All attacks with that weapon deal an addtional 1d6 damage.")
-        ,(disipline-rank 2 "Annoint Armor"
+        "The effect lasts for 30 minutes. Touch a weapon, All attacks with that weapon deal an additional 1d6 damage.")
+        ,(disipline-rank 2 "Anoint Armor"
             "1 PP" "Quick Action" "Touch" 
             "")
-        ,(todo "Annoint Armor" "Buff a suit of armor for a full fight")
-        ,(todo "Annoint" "Add ranks 2 and 3 for disciplie")
+        ,(todo "Anoint Armor" "Buff a suit of armor for a full fight")
+        ,(todo "Anoint" "Add ranks 2 and 3 for discipline")
     ])
     ,(subsubsection :title [Beacon of Hope][
         ,(disipline-rank 1 "Beacon of Hope"
             "1 PP" "Quick Action" "Allies in Sight" 
-            "A bright light shines from inside your for a short moment. All Allies who can see the light can immmediately roll saves against fear based effects.")
-        ,(todo "Beacon of Hope" "Add ranks 2 and 3 for disciplie")
+            "A bright light shines from inside you for a short moment. All Allies who can see the light can immediately roll saves against fear based effects.")
+        ,(todo "Beacon of Hope" "Add ranks 2 and 3 for discipline")
     ])
 ])
 ])

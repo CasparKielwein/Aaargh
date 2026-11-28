@@ -1,20 +1,20 @@
 (section :title [Rogue][
 ,(index "Rogue")
 
-You are a rogue, trickster, schemmer, scroundel.
+You are a rogue, trickster, schemer, scoundrel.
 
 Rogues specialize on exploiting every weakness they find in their enemies.
 On face value, they don't appear very threatening, having a low number of hit points and wielding small weapons.
 But once a rogue inevitably finds a weakness in their target, they show their true power using their ,(it [sneak attacks]) for devastating effect.
 
 ,(comment [
-    The play-style of the rogue is focuses on exploiting opportunities.
+    The play-style of the rogue is focused on exploiting opportunities.
     Without advantage, they do less damage than Fighters and have a smaller selection of abilities than Sorcerers or Druids.
     Their combat abilities are built around the Sneak Attack discipline.
     They only have one static "dimension" of diversification in their Scum and Villainy feature
     but the Sneak Attack discipline has many more branching points where choices influence the character than disciplines of other classes.
    ,(linebreak)
-    Most Rogue Discipline cost Power-Point.
+    Most Rogue Disciplines cost Power-Point.
     Unlike the Fighter (or Wizard Cantrips) there are very few free Maneuvers.
    ,(linebreak)
     Maneuvers give mostly buffs and movement effects.
@@ -24,7 +24,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 ,(subsection :title [Proficiencies][
    ,(itemize (item [Skill Proficiency: Choose two skills from the following: Stealth, Streetwise, Athletics, Charm])
              (item [Starting Hit Points: 6 + ,(it [Tough])])
-             (item [Hit Points per Levefl: 3])
+             (item [Hit Points per Level: 3])
              (item [Endurance: 6])
              (item [Power-Points: 3]))
 ])
@@ -32,7 +32,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 ,(subsection :title [Equipment][
    ,(itemize 
       (item [Two weapons])
-      (item [A suite of armor])
+      (item [A suit of armor])
    )
 ])
 
@@ -42,7 +42,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 
     ,(disipline-rank 1 "Sneak Attack"
         "0 PP" "Free Action" "one enemy" 
-        [Once per round, when you hit a target with advantage you can chose do a ,(bold [Sneak Attack]). If you do so, the attack deals an additional ,(bold [2d6]) damage.])
+        [Once per round, when you hit a target with advantage you can choose to do a ,(bold [Sneak Attack]). If you do so, the attack deals an additional ,(bold [2d6]) damage.])
         
         ,(disipline-rank 2 "Assassin"
         "-" "-" "-" 
@@ -59,7 +59,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
         
         ,(disipline-rank 3 ""
         "-" "-" "all enemies you just hit" 
-        "You can deal sneak attack damage to every target you hit with advantage. You can still only deal neak attack damage to each target once per round.")
+        "You can deal sneak attack damage to every target you hit with advantage. You can still only deal sneak attack damage to each target once per round.")
 ])
 
 ,(subsection :title [Scum and Villainy][
@@ -88,7 +88,7 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
         "-" "-" "-" 
         "You can shift either before or after the attack.")
 
-        ,(todo "Nimble Attack" "Add ranks 3 for disciplie")
+        ,(todo "Nimble Attack" "Add ranks 3 for discipline")
     ])
     
     ,(subsubsection :title [Hobbling Strike][
@@ -96,8 +96,8 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
 
     ,(disipline-rank 1 "Hobbling Strike"
         "1 PP" "Full Action" "Melee or Ranged" 
-        "After the attack you gain advantage with attacks against the target util the end of your next turn.")
-    ,(todo "Hobbling Strike" "Add ranks 2 and 3 for disciplie")
+        "After the attack you gain advantage with attacks against the target until the end of your next turn.")
+    ,(todo "Hobbling Strike" "Add ranks 2 and 3 for discipline")
     ])
     
     ,(subsubsection :title [Artful Dodge][
@@ -105,14 +105,14 @@ But once a rogue inevitably finds a weakness in their target, they show their tr
     ,(disipline-rank 1 "Artful Dodge"
         "1 PP" "Move Action" "Self" 
         "Move up to your speed. Your movement does not trigger Opportunity attacks and you can move through enemies.")
-    ,(todo "Artful Dodge" "Add ranks 2 and 3 for disciplie")
+    ,(todo "Artful Dodge" "Add ranks 2 and 3 for discipline")
     ])
     ,(subsubsection :title [Smoke Grenade][
     
     ,(disipline-rank 1 "Smoke Grenade"
         "1 PP" "Quick Action" "25'" 
-        "Creates a cloud of smoke with radius of 5' within range. The smoke obscurs vision and all targets observed through the smoke are considered obscursd.")
-    ,(todo "Smoke Grenade" "Add ranks 2 and 3 for disciplie")
+        "Creates a cloud of smoke with radius of 5' within range. The smoke obscures vision and all targets observed through the smoke are considered obscured.")
+    ,(todo "Smoke Grenade" "Add ranks 2 and 3 for discipline")
     ])
 ])
 ])

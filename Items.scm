@@ -14,8 +14,8 @@ You can carry two large items.
 One Large item in your hands and One on your body / back.
 
 You can choose to carry one additional large item.
-If do you are ,(bold "encumbered").
-While encombered you loose one point of ,(bold "Endurance") at the start off all challanges and combat encounters.
+If you do, you are ,(bold "encumbered").
+While encumbered you lose one point of ,(bold "Endurance") at the start of all challenges and combat encounters.
 
 You can carry five small items in pouches where you can quickly reach them.
 ])
@@ -28,7 +28,7 @@ You can carry five small items in pouches where you can quickly reach them.
               (item [Sharp(x): When rolling the weapon’s damage results in a roll lower than the sharp value of the weapon for any die, the damage of that roll is considered the sharp value of the weapon instead.])
               (item [Load: After making an attack with the weapon, the user needs to spend an action to reload the weapon, before they can attack with it again.])
               (item [Light: Melee Attacks with this Weapon can be made with ,(it [Dexterity]) or ,(it [Toughness]).])
-              (item [Large: You can carry two large itmes without being encumbered])
+              (item [Large: You can carry two large items without being encumbered])
     )
 ])
 
@@ -49,13 +49,13 @@ You can carry five small items in pouches where you can quickly reach them.
     (tr (td "Warhammer") (td "Hammer") (td "1d8") (td "Versatile, Sharp 3"))
     (tr (td "Longsword") (td "Blade") (td "1d8") (td "Versatile"))
     (tr (td "Battleaxe") (td "Axe") (td "1d8") (td "Versatile, Devastating"))
-    (tr (td "Kopesh") (td "Blade, Axe") (td "1d8") (td ""))
+    (tr (td "Khopesh") (td "Blade, Axe") (td "1d8") (td ""))
     (tr (td "Glaive") (td "Polearm") (td "1d8") (td "2H, Reach, Large"))
-    (tr (td "Halbert") (td "Polearm") (td "1d8") (td "2H, Reach, Large"))
+    (tr (td "Halberd") (td "Polearm") (td "1d8") (td "2H, Reach, Large"))
     (tr (td "Longspear") (td "Polearm") (td "1d8") (td "2H, Reach, Large"))
     (tr (td "Greatsword") (td "Blade") (td "1d12") (td "2H, Large"))
     (tr (td "Greataxe") (td "Axe") (td "1d12") (td "2H, Devastating, Large"))
-    (tr (td "Warhammer") (td "Hammer") (td "1d12") (td "2H, Shartp 5, Large"))
+    (tr (td "Warhammer") (td "Hammer") (td "1d12") (td "2H, Sharp 5, Large"))
     (tr (td "Falchion") (td "Blade, Axe") (td "1d10") (td "2H, Large"))
     (tr (td "Shield") (td "") (td "1d4") (td "+2 AC, Large"))
 )
@@ -70,7 +70,7 @@ You can carry five small items in pouches where you can quickly reach them.
     (tr (td "Sling") (td "Bow") (td "1d4") (td "2H, Light"))
     (tr (td "Light Crossbow") (td "Bow") (td "1d8") (td "2H, Load (quick), Light"))
     (tr (td "Warbow") (td "Bow") (td "1d10") (td "2H, Large"))
-    (tr (td "Heavy Crossbowf") (td "Bow") (td "1d12") (td "2H, load (move), Large"))
+    (tr (td "Heavy Crossbow") (td "Bow") (td "1d12") (td "2H, load (move), Large"))
     (tr (td "Spear") (td "Polearm") (td "1d6") (td "Light, Versatile, Thrown"))
     (tr (td "Dagger") (td "Blade") (td "1d4") (td "Thrown Light"))
     (tr (td "Throwing Axe") (td "Axe") (td "1d6") (td "Thrown"))
@@ -89,7 +89,7 @@ You can carry five small items in pouches where you can quickly reach them.
 )
 
 ,(table :border 1 :width 50.
-    (tr :bg "#cccccc" (th :colspan 6 "Advanced and Magic Amor"))
+    (tr :bg "#cccccc" (th :colspan 6 "Advanced and Magic Armor"))
     (tr (th "Name") (th "AC") (th "Secondary Def") (th "Min Toughness") (th "Speed Penalty") (th "Disadvantage"))
     (tr (td "Full Plate") (td "18") (td "") (td "3") (td "-5'") (td "Stealth, Large"))
     (tr (td "Bone Armor") (td "16") (td "Fort +2") (td "3") (td "") (td "Stealth, Large"))
@@ -99,12 +99,12 @@ You can carry five small items in pouches where you can quickly reach them.
 ,(comment[
     Blade Weapons have the greatest utility but generally do one die type less damage than Axes.
     Talents and Maneuvers targeting blade Weapons are better than those for Axes and Hammers.
-    Axes have the highest potential for damage having the ,(it [devastating]) attribute and talents supporting conditionally damage boni.
-    Hammers are have the highest average damage. Talents supporting hammers add debuffs that are useful for low damage builds.
+    Axes have the highest potential for damage having the ,(it [devastating]) attribute and talents supporting conditional damage bonuses.
+    Hammers have the highest average damage. Talents supporting hammers add debuffs that are useful for low damage builds.
     Crossbows do more damage than bows, but the ,(bold [Load]) Attribute limits them to one attack per round.
     Thrown Weapons do even less damage but provide versatility by being one-handed and also usable as melee weapons.
    ,(linebreak)
-    Everyone can wear every armor, there are no restriction for class or attribute values.
+    Everyone can wear every armor, there are no restrictions for class or attribute values.
     Talents and Magic Items encourage using lighter armor to advance certain play-styles.
 ])
 ,(section :title [Adventurers Equipment][
@@ -112,20 +112,20 @@ You can carry five small items in pouches where you can quickly reach them.
 ,(subsection :title [Dungeoneering][
     ,(itemize (item [50' of Rope, strong enough to hold a person and their equipment.])
               (item [Ten foot pole, a long pole of wood to poke around dangerous places. ,(bold "Large")])
-              (item [Torch, to fight the darkness underground, can be used as an Improvised weaponn])
+              (item [Torch, to fight the darkness underground, can be used as an Improvised weapon])
               (item [Storm lantern, fancier than a torch, breaks easily])
               (item [Quiver, store arrows and bolts in an easy to reach place])
     )
 ])
 
 ,(subsection :title [Traveling and Survival][
-    ,(itemize (item [Sleeping mat, to insulate a sleeping place against against wet and cold ground])
+    ,(itemize (item [Sleeping mat, to insulate a sleeping place against wet and cold ground])
               (item [Small tent, cramped when two people sleep in it. ,(bold "Large")])
               (item [Flint and Steel, to start campfires])
               (item [Rations: Jerky and other dried food. feeds a person for a few days.])
               (item [Large Backpack stores 10 items but they are hard to reach. ,(bold "Large")])
               (item [Small backpack, stores another 5 items but they are hard to reach])
-              (item [A larget pot to cook decent meals for six people. ,(bold "Large")])
+              (item [A large pot to cook decent meals for six people. ,(bold "Large")])
               (item [A small cooking set])
               (item [Thick fur coats to protect against extreme cold. ,(bold "Large")])
               (item [A leather coat and a wide brimmed hat])
@@ -223,12 +223,12 @@ You can carry five small items in pouches where you can quickly reach them.
         ,(todo "Hammer of the Thundergod" "Add three properties")
     ])
     ,(subsubsection :title [Ghost Blade][
-        When cause damage with a weapon attack or a spell, you gain one temporary hit point per enemy you damage.
+        When you cause damage with a weapon attack or a spell, you gain one temporary hit point per enemy you damage.
     ])
     ,(subsubsection :title [Songblade][
         Any blade weapon
         The songblade emits unnatural sounds and music when you fight with it.
-        It counts as a muiscal instrument and you are automatically proficient with it.
+        It counts as a musical instrument and you are automatically proficient with it.
     ])
     ,(subsubsection :title [Spellslingers Wand][
         A well balanced Magic Wand

@@ -7,7 +7,7 @@ You can't give fanmail to yourself, though.
 Fanmail can be accumulated endlessly, and there is no strict limit on how many may be given, but more than 5 per player per session of play should be highly unusual
 Per thing that pleases, only one fanmail may be given, even if it pleases multiple players.
 
-Stuff that might qualify include athmospheric roleplaying, a clever joke, a clever tactic,
+Stuff that might qualify include atmospheric roleplaying, a clever joke, a clever tactic,
 taking one for the team or other teamplay, being very useful in the adventure and advancing the plot, as a consolation for some frustration suffered during play (but endured well) etc.
 
 You may also award fanmail for certain out of game things like writing a session report, creating a map or other illustration etc.

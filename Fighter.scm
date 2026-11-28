@@ -1,7 +1,7 @@
 
 (section :title [Fighter][
 ,(index "Fighter")
-You are a Fighter! You best foes with physical might and superior martial prowess.
+You are a Fighter! You best your foes with physical might and superior martial prowess.
 
 ,(comment [
    The Fighter is intended to have a very "in your face" kind of play-style.
@@ -12,7 +12,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
    ,(linebreak)
    The Fighter has multiple ways of diversification. Two are the main class features:
    ,(linebreak)
-   The fighting style lets the player chose a combat situation the Fighter excels in.
+   The fighting style lets the player choose a combat situation the Fighter excels in.
    Fighting Style and Equipment determine if the Fighter is a Tank or a Striker.
    ,(linebreak)
    The Martial Discipline is a discipline tree which defines how the Fighter regains Power-Points.
@@ -33,7 +33,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
 ,(subsection :title [Equipment][
    ,(itemize 
       (item [Two weapons or a Weapon and a shield of your choice.])
-      (item [A suite of armor])
+      (item [A suit of armor])
    )
 ])
 
@@ -41,7 +41,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
    Choose a Fighting Style for your Fighter:
 
    ,(subsubsection :title [Duelist][
-      When you make an attack and no other target is adjacent to either you or the enemy you gain adcantage on the attack.
+      When you make an attack and no other target is adjacent to either you or the enemy you gain advantage on the attack.
    ])
    ,(subsubsection :title [Marauder][
       When you move 10' as part of your attack action you deal an additional 1d6 damage.
@@ -56,7 +56,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
    This discipline will determine the way you fight.
    It serves as your main source of Power-Points.
 
-   Chose between two Martial Disciplines:
+   Choose between two Martial Disciplines:
       ,(enumerate 
       (item [Rage])
       (item [Focus])
@@ -70,7 +70,7 @@ You are a Fighter! You best foes with physical might and superior martial prowes
          
          ,(disipline-rank 1 "Rage"
                "" "" "" 
-               "The first time you are bloodied during a fight, you enter a terrible rage. When you enter the rage you gain one Maneuver Point.")
+               "The first time you are bloodied during a fight, you enter a terrible rage. When you enter the rage you gain one Power-Point.")
          ,(disipline-rank 2 "Escalation"
                "" "" ""
                "While you are bloodied all your attacks deal an additional die of damage.")
@@ -107,15 +107,15 @@ You are a Fighter! You best foes with physical might and superior martial prowes
       
       ,(disipline-rank 1 "Watchful Strike"
          "0 PP" "-" "Adjacent" 
-         "Whenever a marked enemy that is adjacent to you shifts or makes an attack that does not include you, you can make a melee basic attack against that enemy as an reaction.")
+         "Whenever a marked enemy that is adjacent to you shifts or makes an attack that does not include you, you can make a melee basic attack against that enemy as a reaction.")
 
       ,(disipline-rank 2 "Vigilance"
          "-" "-" "-" 
-         "Your watchfully Strike becomes an opportunity interrupt.")
+         "Your Watchful Strike becomes an opportunity interrupt.")
 
       ,(disipline-rank 2 "Maneuvering Watch"
          "-" "-" "-" 
-         "When you hit an enemy with your watchfully Strike you may push that enemy 5'.")
+         "When you hit an enemy with your Watchful Strike you may push that enemy 5'.")
 
       ,(disipline-rank 3 "Eternal Watch"
          "+1 PP" "-" "-" 
@@ -159,11 +159,11 @@ You are a Fighter! You best foes with physical might and superior martial prowes
 
       ,(disipline-rank 2 "Lead the charge"
          "+1 PP" "-" "-" 
-         [After your attack one ally within your ,(bold [Mind]) * 5' state can make a charge attack.])
+         [After your attack one ally within ,(bold [Mind]) × 5' of you can make a charge attack.])
                   
       ,(disipline-rank 2 "Knock Back"
          "+1 PP" "" "" 
-         [On hit you knock the target back 5 time your ,(bold [Tough]) feet.])
+         [On hit you knock the target back 5 times your ,(bold [Tough]) feet.])
 
       ,(todo "Lead the Fight" "Add rank 3 and higher")
    ])

@@ -26,7 +26,7 @@ In terms of rules your Hero has the following core abilities:
 To create your hero you have to make some choices.
 
 ,(section :title [Ancestry][
-   First chose the Ancestry of your hero.
+   First choose the Ancestry of your hero.
    From your ancestry you gain one discipline, proficiency in some skills as well as a trait which is unique to each ancestry.
 
    Available ancestries are:
@@ -39,7 +39,7 @@ To create your hero you have to make some choices.
 ])
 
 ,(section :title [Background][
-   Next chose a Background for your Hero.
+   Next choose a Background for your Hero.
    The background of your hero defines where they came from and what they did before becoming an adventurer.
    Each background provides your hero with proficiency in some skills as well as a unique trait.
    Background traits can be used outside of combat and give each hero a unique ability to help the group during their adventures.
@@ -56,10 +56,10 @@ To create your hero you have to make some choices.
 ])
 
 ,(section :title [Heroes Path][
-   After having chosen a background you chose your heroes path.
+   After having chosen a background you choose your hero's path.
    The chosen path of a hero defines how they fight and approach the many dangerous situations and problems during your adventures.
    Each path provides a large selection of disciplines as well as some passive traits.
-   In particular, you have to make a choice how regain Power-Points to enhance your abilities. 
+   In particular, you have to make a choice how to regain Power-Points to enhance your abilities. 
 
    Available Paths are:
    ,(enumerate (item [Druid])
@@ -80,6 +80,6 @@ To create your hero you have to make some choices.
    But your hero should have all necessary basic equipment like a simple suit of armor and a weapon.
 ])
 ,(section :title [Finalize][
-   Give you hero a name.
+   Give your hero a name.
 ])
 ])

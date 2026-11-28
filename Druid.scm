@@ -61,7 +61,7 @@ You can choose between the Beast Form and the Natures Companion Disciplines.
   
     ,(disipline-rank 3 "Skittering Form"
         "-" "Move Action" "-" 
-        "In beast form you can fly as your move action. You must land at the end of your move..")
+        "In beast form you can fly as your move action. You must land at the end of your move.")
 
     ,(disipline-rank 3 "Skittering Form"
         "+1 PP" "Quick Action" "-" 
@@ -69,12 +69,12 @@ You can choose between the Beast Form and the Natures Companion Disciplines.
   ])
 
 ,(subsubsection :title [Natures Companion][
-    Some druids lean to call upon a beast companion to assist them and further their bonds with nature.
+    Some druids learn to call upon a beast companion to assist them and further their bonds with nature.
     The companion can be either a natural beast or a spirit companion.
     ,(linebreak)
     ,(p [
         A companion is a medium sized creature.
-        They move in the same action as the druide but have their own speed value.
+        They move in the same action as the druid but have their own speed value.
         They have their own reaction and can make attacks of opportunity.
         They do not(!) have their own Full Action.
         You can spend one Full Action to let your beast companion use a Full Action instead.
@@ -84,7 +84,7 @@ You can choose between the Beast Form and the Natures Companion Disciplines.
     ,(bold "Beast Companion")
     ,(linebreak)
      Your companion is a natural beast with a physical body.
-     Chose either a predator or a guardian
+     Choose either a predator or a guardian
      ,(linebreak)
 
     ,(itemize (item [Predator: ])
@@ -105,12 +105,12 @@ You can choose between the Beast Form and the Natures Companion Disciplines.
 
     ])
 
-    ,(disipline-rank 1 "Call Spirit Compation"
+    ,(disipline-rank 1 "Call Spirit Companion"
             "1 PP" "Quick Action" "40'"
-            "You call your spirit compantion to appear near to you
-            If your spirit compantion is already present, they will disappear and then reappear.")
+            "You call your spirit companion to appear near to you
+            If your spirit companion is already present, they will disappear and then reappear.")
 
-    ,(disipline-rank 1 "Summon Beast Compantion"
+    ,(disipline-rank 1 "Summon Beast Companion"
             "0 PP" "1 hour" "Self"
             "In a ritual of fertility, blood, and primordial powers you call forth your beast companion.
             They will appear in a nearby forest or other suitable place and join you once more.")
@@ -120,13 +120,13 @@ You can choose between the Beast Form and the Natures Companion Disciplines.
             "You direct your companion to strike nearby enemies.
             Your beast companion makes one attack against a target of your choice.")
 
-    ,(disipline-rank 2 "Waring Cry"
+    ,(disipline-rank 2 "Warning Cry"
             "1 PP" "Quick Action" "Companion"
-            "The compation utters a warning cry, granting all allies within 100 feet an extra move action that won't trigger attacks of opportunity")
+            "The companion utters a warning cry, granting all allies within 100 feet an extra move action that won't trigger attacks of opportunity")
 
     ,(disipline-rank 3 "Wolf Pack Tactics"
             "-" "-" "-"
-            "When you are adjacent to yor beast compaion you and the companion gain advantage on attack rolls.")
+            "When you are adjacent to your beast companion you and the companion gain advantage on attack rolls.")
 
   ])
 ])
@@ -165,7 +165,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
 
     ,(disipline-rank 3 "Mobile Form"
         "+1 PP" "-" "Burst with diameter 10' within 50'" 
-        "Grasping vinees is an area of effect spell now")
+        "Grasping Vines is an area of effect spell now")
 
     ,(disipline-rank 3 "Crushing Grasp"
         "-" "-" "Ranged 15'" 
@@ -174,7 +174,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
 ,(subsubsection :title [Master of the Wind][
 
     ,(disipline-rank 1 "Healing Winds of Spring"
-        "1 PP" "Quick Actioon " "All allies in a cirle with 5' radius within 50'" 
+        "1 PP" "Quick Action" "All allies in a circle with 5' radius within 50'" 
         "Each ally in the target regains 1d6 +Mind Hit points.")
     ,(disipline-rank 2 "Burning Winds of Summer"
         "-" "-" "-" 
@@ -192,7 +192,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
         "+1 PP" "-" "-"
         "You can choose to spend an additional Power-Point when casting a Wind Spell and increase the radius by 5'")
 
-        ,(todo "Master of the Wind" "Add ranks 2-3 for disciplie")
+        ,(todo "Master of the Wind" "Add ranks 2-3 for discipline")
         ,(todo "Healing Wind" "Bring in line with other healing powers")
 ])
 ,(subsubsection :title [Pounce][
@@ -202,21 +202,21 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
     ,(disipline-rank 2 "Bite"
         "-" "-" "-" 
         "Pounce causes additional an 1d8 damage.")
-    ,(todo "Pounce" "Add ranks 3 for disciplie")
+    ,(todo "Pounce" "Add ranks 3 for discipline")
 ])
 ,(subsubsection :title [Burst of Savagery][
     ,(disipline-rank 1 "Burst of Savagery"
         "2 PP" "Consumes all actions of your turn." "Melee" 
-        "Make one ranged or melee atack per Action against enemies in range. If you use all your actions - full action, move action, Quick action - you can make three atacks. You must decide the targets of your attack before you roll.")
+        "Make one ranged or melee attack per Action against enemies in range. If you use all your actions - full action, move action, Quick action - you can make three attacks. You must decide the targets of your attack before you roll.")
     ,(disipline-rank 2 "Triumphant Roar"
         "-" "-" "Enemies within 30'"
         "After the attacks are resolved you mark each enemy in 30'")
     ,(disipline-rank 3 "Rip and Tear"
         "-" "-" "-"
-        "You must attack with a natural attack or one handed weapon. Each Burst of Savagery attack deals an addtiona die of damage.")
+        "You must attack with a natural attack or one handed weapon. Each Burst of Savagery attack deals an additional die of damage.")
     ,(disipline-rank 4 "Until it is done"
         "+X" "-" "-"
-        "You can keep spending Power-Points and keep making attacks, one Power-Point pro additional attack")
+        "You can keep spending Power-Points and keep making attacks, one Power-Point per additional attack")
 
 ])
 ,(subsubsection :title [Woodland Strider][
@@ -226,7 +226,7 @@ Druids sometimes meet in druidic circles. The members of a circle share an ideol
     ,(disipline-rank 2 "The Tall Grass"
         "" "" "Self"
         "While you are under the effect of Woodland Strider you gain concealment while you are in difficult terrain.")
-    ,(todo "Woodland Strider" "Add ranks 3 for disciplie")
+    ,(todo "Woodland Strider" "Add ranks 3 for discipline")
 ])
 ])
 ])

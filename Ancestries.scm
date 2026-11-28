@@ -54,7 +54,7 @@ Dragonborn, Half-Dragons, The ancient rulers of the skies.
 ])
 
 ,(subsection :title [Draconic Heritage][
-    Choose dragon and an ascociated element. Gain ,(it [resistance]) to that element.
+    Choose a dragon and an associated element. Gain ,(it [resistance]) to that element.
 ])
 
 ,(subsection :title [Discipline: Dragonbreath][
@@ -87,13 +87,13 @@ Dragonborn, Half-Dragons, The ancient rulers of the skies.
 
 Horned and Dangerous, Large and in Charge
 
-,(enumeration "Minotauer Quirks"
+,(enumeration "Minotaur Quirks"
     [A prominent nose ring or other facial jewelry]
     [Unusually large horns that curve in a distinctive pattern]
     [Black-striped fur]
     [Horn adornments - Your horns are covered in intricate carvings])
 
-,(todo "Minotauer" "Add two quirks")
+,(todo "Minotaur" "Add two quirks")
 
 ,(subsection :title [Traits][
 ,(itemize (item [Speed: 30'])
@@ -105,18 +105,18 @@ Horned and Dangerous, Large and in Charge
     You can use your horns for unarmed melee attacks.
     Roll attack rolls with +Tough and deal 1d8 + Tough damage on hit.
 
-    ,(disipline-rank 1 "Gorge"
+    ,(disipline-rank 1 "Gore"
         "1 PP" "Quick Action" "Melee" 
         "On hit deal 1d8 + Tough damage.")
 
     ,(disipline-rank 2 "Trampling Charge"
         "2 PP" "Full Action" "Melee" 
         "Make A charge and use your horns as weapons.
-        Deal Tough Damage to each enemies you move adjacent to during the charge")
+        Deal Tough Damage to each enemy you move adjacent to during the charge")
 
     ,(disipline-rank 3 "Piercing Charge"
         "-" "-" "-" 
-        "When you hit a target with your horns you can decide to graple the target.")
+        "When you hit a target with your horns you can decide to grapple the target.")
 
     ,(disipline-rank 3 "Bleeding Wound"
         "+1 PP" "-" "-" 
@@ -133,14 +133,14 @@ Horned and Dangerous, Large and in Charge
 ,(enumeration "Human Quirks"
     [A noticeable limp]
     [Extravagant hair]
-    [Magnificent moustach]
+    [Magnificent moustache]
     [Physical prime - an extremely athletic build like a statue of a hero of old]
     [Albino]
     [Overweight, but not necessarily slow or weak])
 
 ,(subsection :title [Traits][
     ,(itemize (item [Speed: 30'])
-            (item [Language: Common, once of your choice])
+            (item [Language: Common, one of your choice])
             (item [Skills: Streetwise or Charm]))
 ])
 
@@ -179,7 +179,7 @@ Horned and Dangerous, Large and in Charge
 ,(subsection :title [Elven Accuracy][
     ,(disipline-rank 1 "Accuracy"
         "1 PP" "Free Action" "Self" 
-        "After making a attack roll, you can spend a Power-Point to reroll a single die or both dice when rolling with advantage or disadvantage.")
+        "After making an attack roll, you can spend a Power-Point to reroll a single die or both dice when rolling with advantage or disadvantage.")
     ,(disipline-rank 2 "Fade Back"
         "-" "-" "-"
         "After you resolved your reroll and all effects you can move 10' as a free action")
@@ -194,7 +194,7 @@ Horned and Dangerous, Large and in Charge
 
 ,(enumeration "Halfling Quirks"
     [Abnormally curly hair that never stays in place.]
-    [A perpetually cheerrful expression, even in the face of danger or adversity.]
+    [A perpetually cheerful expression, even in the face of danger or adversity.]
     [Large pointy ears]
     [Hairy feet and a refusal to wear shoes.]
     [Large eyes making you look cute or spooky]
@@ -203,7 +203,7 @@ Horned and Dangerous, Large and in Charge
 
 ,(subsection :title [Traits][
     ,(itemize (item [Speed: 30'])
-            (item [Language: once of your choice])
+            (item [Language: one of your choice])
             (item [Skills: Streetwise or Stealth]))
 ])
 
@@ -213,7 +213,7 @@ Horned and Dangerous, Large and in Charge
         "After an enemy hits you with an attack, but before damage is rolled, you can spend a Power-Point to force the DM to reroll the attack against you.")
     ,(disipline-rank 2 "Lucky Dodge"
         "-" "-" "-"
-        "After the reroll and potentiall effects of the attack are resolved you can shift 5' as a free action.")
+        "After the reroll and potential effects of the attack are resolved you can shift 5' as a free action.")
     ,(disipline-rank 3 "A boon to your Friends"
         "2 PP" "Reaction" "Ally within 25'"
         "After an enemy hits an ally with an attack, but before damage is rolled, you can force the DM to reroll the attack against the ally.")

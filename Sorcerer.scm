@@ -8,7 +8,7 @@ You are a Sorcerer, as master of the arcane forces!
     Wizards have more utility, Warlocks deal more damage.
    ,(linebreak)
     Sorcerers have more diversity and utilities in their abilities than godsworn or druids.
-    They are very much focussed on their spell abilities and lack the defining abilities
+    They are very much focused on their spell abilities and lack the defining abilities
     of godsworn and druids which are not active spells.
    ,(linebreak)
     Higher level Abilities of Sorcerers are often new powerful spells.
@@ -27,7 +27,7 @@ You are a Sorcerer, as master of the arcane forces!
 Every Sorcerer obtained their magical powers through a different source, from ancient tomes to pacts with otherworldly beings.
 
 ,(subsubsection :title [Ancient Lore][
-    You acquired your knowledge of the arcane by studying ancient books and scrolls. Maybe you formally enrolled in a magic academy or found them in decrypt ruins.
+    You acquired your knowledge of the arcane by studying ancient books and scrolls. Maybe you formally enrolled in a magic academy or found them in decrepit ruins.
     You gain an additional two Power-Points after a long rest.
 
     When gaining a new Discipline Level you can choose to gain an additional Maneuver from the same Level of a Discipline you already own.
@@ -36,9 +36,9 @@ Every Sorcerer obtained their magical powers through a different source, from an
     You forged a terrible pact with a powerful being. It gave you fantastic powers, but they come with a price which could be horrible indeed.
     You gain the Warlocks Curse discipline.
 
-    ,(disipline-rank 1 "Warlocks Cure"
+    ,(disipline-rank 1 "Warlocks Curse"
         "1 PP" "Quick Action" "40'" 
-        "You can put your curse on an enemy you can see. The curse lasts until the end of the encounter. Whenever you cast a spell to target the cursed enemy, the Power-Point cost of that spell is reduced by one..")
+        "You can put your curse on an enemy you can see. The curse lasts until the end of the encounter. Whenever you cast a spell to target the cursed enemy, the Power-Point cost of that spell is reduced by one.")
     ,(disipline-rank 2 "Curse Group"
         "+1 PP" "" "Circle with 5' Radius within 40'"
         "You can put your warlocks curse on each enemy in a circle.")
@@ -57,7 +57,7 @@ Every Sorcerer obtained their magical powers through a different source, from an
     Spells of pure mayhem and destruction
     
     ,(disipline-rank 1 "Bolt"
-        " PP" "Full Action" "40'" 
+        "0 PP" "Full Action" "40'" 
         "Magic Ranged attack +Mind. On hit deal 1d8 + Mind damage")
 
     ,(disipline-rank 2 "Fire Blast"
@@ -75,13 +75,13 @@ Every Sorcerer obtained their magical powers through a different source, from an
     ,(todo "Fire Bolt" "Add rules, modifies Bolt")
 
     ,(disipline-rank 4 "Fire Ball"
-        "2 PP" "Full Action" "Circle with diameter of 10' wthin 50'"
+        "2 PP" "Full Action" "Circle with diameter of 10' within 50'"
         "On hit deal 3d8 + Mind Fire Damage.")
 
     ,(disipline-rank 5 "Maelstrom of Destruction"
-        "3 PP" "Full Action" "Circle with diameter of 20' wthin 50'" 
+        "3 PP" "Full Action" "Circle with diameter of 20' within 50'" 
         "Create an arcane storm which deals 3d8 + Mind Fire and Physical Damage
-        On each following turn you can move the Mealstrom by 5' and repeat the attack against each target for the cost of 1 Power-Point.
+        On each following turn you can move the Maelstrom by 5' and repeat the attack against each target for the cost of 1 Power-Point.
         If you don't the storm ends.")
     ])
     ,(subsubsection :title [Domination][
@@ -105,11 +105,11 @@ Every Sorcerer obtained their magical powers through a different source, from an
             "X" "Full Action" "-" 
             "You can cast command against a number of targets up to your proficiency modifier. The cost is 1 Power-Point per target.")
 
-    ,(todo "Domination" "Add ranks 2 and 4 for disciplie")
+    ,(todo "Domination" "Add ranks 2 and 4 for discipline")
 
     ])
     ,(subsubsection :title [Arcane Force][
-        Telecinetics and magical force projection
+        Telekinetics and magical force projection
         
     ,(disipline-rank 1 "Thunder Wave"
             "0 PP" "Full Action" "Blast attack, 15' cone 90° wide" 
@@ -125,7 +125,7 @@ Every Sorcerer obtained their magical powers through a different source, from an
         
     ,(disipline-rank 1 "Counter-spell"
             "1 PP" "Full Action" "Ranged Spell 50'" 
-            "Choose an effect within range which can be reasonably considered a magical effect. The Effect immmediately ends.")
+            "Choose an effect within range which can be reasonably considered a magical effect. The Effect immediately ends.")
             
     ,(disipline-rank 1 "Increase Damage"
             "+1" "Free Action" "-"
@@ -140,18 +140,18 @@ Every Sorcerer obtained their magical powers through a different source, from an
         
     ,(disipline-rank 3 "Quick Counter"
             "+1 PP" "-" "-" 
-            "You can cast Anti-Magic as a reaction when you observe someone in range casting a spell.
-            The spell of the target automaticaly fails. 
+            "You can cast Counter-spell as a reaction when you observe someone in range casting a spell.
+            The spell of the target automatically fails. 
             All Attack rolls are considered misses.")
     ])
-    ,(subsubsection :title [Ilusions][
+    ,(subsubsection :title [Illusions][
 
-    ,(disipline-rank 1 "Apparation"
+    ,(disipline-rank 1 "Apparition"
             "1 PP" "Quick Action" "25'" 
-            [You conjure the gostly apparation of a mighty warrior in a free position within range.
-            The apparation disappears at the end of your next turn.
-            You ,(bold [mark]) every enemy within 25' of the apparation.
-            While maked, each time an enemy makes an atack which does not incude the apparation they roll with disadvantage.])
+            [You conjure the ghostly apparition of a mighty warrior in a free position within range.
+            The apparition disappears at the end of your next turn.
+            You ,(bold [mark]) every enemy within 25' of the apparition.
+            While marked, each time an enemy makes an attack which does not include the apparition they roll with disadvantage.])
         
     ,(disipline-rank 2 "Fake Wall"
             "2 PP" "Quick Action" "50'" 

@@ -3,7 +3,7 @@
 ,(section [
 ,(subsection :title [Arcane (Mind)][
     ,(it [Arcane]) represents the characters knowledge of occult lore, spells, and magical beasts.
-    Use it to identify strange phenomenons, places, creatures, and spells.
+    Use it to identify strange phenomena, places, creatures, and spells.
     The ,(it [Arcane]) skill is used to perform many rituals.
 ])
 ,(subsection :title [Religion (Mind)][
@@ -25,7 +25,7 @@
     In particular roll ,(it [Streetwise]) when you want to find out if someone is deceiving you.
 ])
 ,(subsection :title [Stealth (Dex)][
-    After you finish movement in a position where you are concealed, you can make a strealth check to become hidden from your enemies.
+    After you finish movement in a position where you are concealed, you can make a stealth check to become hidden from your enemies.
 ])
 ,(subsection :title [Charm (Mind)][
     Use the ,(it [charm]) skill to persuade people of your point of view.
@@ -63,7 +63,7 @@ They allow you to develop a character in a direction not dictated by the choice 
     This way one can build a forest ranger type character who supports their allies without resorting to magic.
 ])
 
-,(subsection :title ["Preternatural Speed" (Athletics)][
+,(subsection :title [Preternatural Speed (Athletics)][
     While heroes with a high bonus in ,(it [Athletics]) can already jump considerable distances and heights this discipline takes them to a superhuman level.
     
     ,(disipline-rank 1 "Leap"
@@ -86,13 +86,13 @@ They allow you to develop a character in a direction not dictated by the choice 
 ])
 ,(subsection :title [Find Weakness (Streetwise)][
     ,(disipline-rank 1 "Find Weakness"
-        "1 PP" "Quick ACtion" "Target you can observe" 
-        [Roll an ,(it [Streetwise]) check against the targets will defence. If you succeed, the target has vulnerability against damage from your next attack against it.])
+        "1 PP" "Quick Action" "Target you can observe" 
+        [Roll a ,(it [Streetwise]) check against the targets will defense. If you succeed, the target has vulnerability against damage from your next attack against it.])
 ])
 ,(subsection :title [Stealth][
 
     ,(disipline-rank 1 "Move in the Shadows"
-        "1 PP" "Move ACtion" "Self" 
+        "1 PP" "Move Action" "Self" 
         "You disappear into the shadows and reappear in a position of your choice within 30'. Both your current position and the target position must be in total darkness.")
         
     ,(disipline-rank 2 "Shadowjump"
@@ -104,8 +104,8 @@ They allow you to develop a character in a direction not dictated by the choice 
     ,(disipline-rank 1 "Disarming Presence"
         "0 PP" "Quick Action" "Creature you can see and who can see you" 
         [Roll a ,(it [Charm]) check against will defense of target.
-        If you succeed te target has disadvantage on all attacks against you until the end of your next turn.
-        If you have marked the target, the mark is removed. If you mark a target effected by ,(it [Disarming Presence]), the disarming presence is lost immediately.
+        If you succeed the target has disadvantage on all attacks against you until the end of your next turn.
+        If you have marked the target, the mark is removed. If you mark a target affected by ,(it [Disarming Presence]), the disarming presence is lost immediately.
         On your turn you can spend your Quick Action to extend the duration of the effect until the end of the next turn.
         You do not need to roll again.])
 
@@ -128,25 +128,25 @@ They allow you to develop a character in a direction not dictated by the choice 
     Power-Points have to be spent when the concoction is brewed.
     Drinking an elixir will trigger the effect, even if the person drinking it does not possess the skill and is not in range of the alchemist.
 
-    You can keep a number of elixisers up to your proficiency modifier.
+    You can keep a number of elixirs up to your proficiency modifier.
 
     ,(disipline-rank 1 "Arcane Alchemy"
         "0 PP" "30 minutes" "-" 
-        "Chose a power you can currently use. You infuse a magic elixiser with this power. Pay the Power-Point cost of that power when you brew the elixier.
-        Anyone who drinks the exlisier immediately trigers the power centered on them.")
+        "Choose a power you can currently use. You infuse a magic elixir with this power. Pay the Power-Point cost of that power when you brew the elixir.
+        Anyone who drinks the elixir immediately triggers the power centered on them.")
         
     ,(disipline-rank 2 "Offensive Alchemy"
         "0 PP" "30 minutes" "-" 
-        "The effect of your elixiers can also be triggered by breaking the bottle which contains them.
+        "The effect of your elixirs can also be triggered by breaking the bottle which contains them.
         Throwing the bottle onto a specific target is a ranged attack against the target.
-        The bottle counts as an improvised throwing weaponn but does no direct damage itself.
+        The bottle counts as an improvised throwing weapon but does no direct damage itself.
         On hit it triggers the effect on the target.")
 
     ,(disipline-rank 3 "Explosive Alchemy"
         "0 PP" "30 minutes" "-" 
-        [You have learned to put offensive area of effect spells into your elixiers.
+        [You have learned to put offensive area of effect spells into your elixirs.
         When the bottle is opened or broken, roll Alchemy tests with ,(bold [Mind]) as attack rolls.
-        You are considered to be under no tempory effects which would influence the attack, damage rolls or attack effects.])
+        You are considered to be under no temporary effects which would influence the attack, damage rolls or attack effects.])
 
 ])
 ,(subsection :title [Treat Wounds (Healers Kit)][

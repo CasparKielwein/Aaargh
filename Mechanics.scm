@@ -7,20 +7,20 @@ Die rolls all have the same format:
             (item [Add your Bonus])
             (item [Compare to target number. If you reach or exceed the target number, your roll succeeds.]))
 
-Typically you will add the following boni to the die:
-,(itemize (item [The value of the approriate attribute])
-            (item [Your Proficiency Bonus. It starts as a +2 bonus and can be increased when your hereo gains levels.  Add it to attack rolls and skill rolls when you are Proficient in the skill.])
-            (item [A bonus from Legendary Items if you have an approriate item with a bonus]))
+Typically you will add the following bonuses to the die:
+,(itemize (item [The value of the appropriate attribute])
+            (item [Your Proficiency Bonus. It starts as a +2 bonus and can be increased when your hero gains levels.  Add it to attack rolls and skill rolls when you are Proficient in the skill.])
+            (item [A bonus from Legendary Items if you have an appropriate item with a bonus]))
 
 
 ,(subsection :title [Advantage and Disadvantage][
   ,(index "Advantage")
   ,(index "Disadvantage")
   If you have an ,(bold "Advantage") you roll one more die and choose the higher roll.
-  If you have a ,(bold "Disdvantage") you roll one more die and choose the lower result.
+  If you have a ,(bold "Disadvantage") you roll one more die and choose the lower result.
 
   Advantage and Disadvantage don't stack, but cancel out each other.
-  For example if a roll benefits from three distinct Advantages and one Disadvantage you roll two d20 and thoose the higher roll.
+  For example if a roll benefits from three distinct Advantages and one Disadvantage you roll two d20 and choose the higher roll.
 ])
 ])
 
@@ -34,7 +34,7 @@ Typically you will add the following boni to the die:
     ,(index "Power-Points")
     You start each day with a fixed number of Power-Points, typically three.
     You spend Power-Points to fuel active abilities and Maneuvers of your Hero.
-    You regain spent Power-Points thru a special ability of your class.
+    You regain spent Power-Points through a special ability of your class.
     You also regain one Power-Point when you take a short rest to recover after an encounter.
   ])
 ])
@@ -68,7 +68,7 @@ To save against a condition, roll a single d20. on a Roll of 11 or higher, you p
 ,(index "Hitpoint")
 Hitpoints at level 1 are determined by your class and the ,(bold [Toughness]) attribute.
 Each Level your hero gains they receive additional hitpoints. 
-The number of hitpoints gained it determined by the class you choose for your hero.
+The number of hitpoints gained is determined by the class you choose for your hero.
 
 ,(subsection :title [Endurance][
   ,(index "Endurance")
@@ -128,10 +128,10 @@ In particular this means you cannot make your attack in the middle of a move wit
 ,(subsection :title [Move Actions][
   ,(index "Move")
   ,(itemize (item [Move your speed])
-            (item [Shift 5: Move carefully accross the battlefield and don't trigger attacks of opportunity])
+            (item [Shift 5: Move carefully across the battlefield and don't trigger attacks of opportunity])
             (item [Stand up])
             (item [Crawl: Move while prone, you are slowed while crawling])
-            (item [Squeeze: Move through a space you normmally wouldn't fit through. You are slowd while squeezing])
+            (item [Squeeze: Move through a space you normally wouldn't fit through. You are slowed while squeezing])
             (item [Run: move your speed +10'. enemies roll all attacks against you with advantage until the start of your next turn.])
             (item [Take a Quick action instead])
             (item [Drink a potion]))
@@ -152,11 +152,11 @@ In particular this means you cannot make your attack in the middle of a move wit
 ,(subsection :title [Reactions][
   ,(index "Reaction")
   ,(itemize (item [Opportunity Attack:
-    If target moves out of an area within an enemies melee reach, that enemy can make a melee Attack against the target.
+    If target moves out of an area within an enemy's melee reach, that enemy can make a melee Attack against the target.
     Resolve the Opportunity attack before the enemy finishes their movement.
 
     If a target makes a ranged attack, casts a ranged spell or performs any other action, which leaves them particularly vulnerable,
-    adjcacent enemies can make an opportunity attack just if they moved.]))
+    adjacent enemies can make an opportunity attack just if they moved.]))
 ])
 ])
 
@@ -174,7 +174,7 @@ While Grappling:
 
 If you are being grappled:
 ,(itemize (item [All attacks you make are rolled with disadvantage except grappling actions.])
-          (item [You can try to break the grapple by rolling an unarmed attack against the opponents ,(it [Fortitude]). This can be done as a ,(it [Move Action]).])
+          (item [You can try to break the grapple by rolling an unarmed attack against the opponent's ,(it [Fortitude]). This can be done as a ,(it [Move Action]).])
           (item [You can try to control the grapple by making an unarmed Attack against Reflex of the opponent. If you succeed you control the grapple.])
           (item [You cannot move or stand up from being prone. You can still teleport if you have the ability.]))
 
@@ -201,7 +201,7 @@ The different types of damage are:
   ,(subsection :title [Prone][
     ,(index "Prone")
     Standing up requires a move action.
-    Attacks from adjacaent enemies are rolled with advantage.
+    Attacks from adjacent enemies are rolled with advantage.
     Ranged attacks from further away are rolled with disadvantage.
   ])
   ,(subsection :title [Slowed][
